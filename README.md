@@ -50,7 +50,7 @@
     <tr> 
         <th> <img src = "Images/Icons/SQLModel_Logo.svg" height = "35"> </th>
         <td> SQLModel is a Python library that merges Pydantic validation and SQLAlchemy ORM mapping into a single, unified data model </td>
-        <td> https://sqlmodel.tiangolo.com/tutorial/ <br> https://www.skillveris.com/cheat-sheets/programming/python-pydantic </td>
+        <td> https://sqlmodel.tiangolo.com/tutorial/ <br> <br> https://www.skillveris.com/cheat-sheets/programming/python-pydantic </td>
         
     </tr>
     <tr> 
