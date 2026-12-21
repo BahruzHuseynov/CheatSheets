@@ -184,6 +184,14 @@
         <td> ChromaDB serves as an open-source vector database that provides a semantic memory layer for AI apps </td>
         <td> https://www.geeksforgeeks.org/nlp/introduction-to-chromadb/ </td>
     </tr>    
+    <tr> 
+        <th> <img src = "Images/Icons/Qdrant_logo.png" height = "40"> </th>
+        <td> Qdrant is an open-source, Rust-based vector database built for fast semantic and filtered similarity search on embeddings </td>
+        <td> https://qdrant.tech/documentation/ </td>
+    </tr>    
+
+
+    
   </tbody>
 </table>
 
